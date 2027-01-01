@@ -8,11 +8,11 @@
         <strong>
           Benedikt Mehler
           <br>
-          Webentwickler / Webdesigner
+          Web Entwickler
           <br>
-          Preu&szlig;enstra&szlig;e 62
+          St. Ingberter Straße 3
           <br>
-          66111 Saarbr&uuml;cken
+          66131 Saarbr&uuml;cken
         </strong>
       </address>
 
