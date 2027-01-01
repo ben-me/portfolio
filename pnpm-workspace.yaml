@@ -1,19 +1,21 @@
-shellEmulator: true
+minimumReleaseAgeExcludePrune: true
 
 trustPolicy: no-downgrade
-
 trustPolicyExclude:
   - chokidar
   - semver
+
+shellEmulator: true
 
 overrides:
   shell-quote: ^1.8.4
   vite: ^8.0.16
 
-onlyBuiltDependencies:
-  - "@parcel/watcher"
-  - esbuild
 allowBuilds:
   "@parcel/watcher": true
   esbuild: true
   sharp: true
+
+permissions:
+  vue-router:
+    skills: false

@@ -6,8 +6,12 @@ import { useNotificationsStore } from "../../app/store/notifications";
 
 // emailjs is the only real side effect of handleSubmit — stub it so we can
 // assert when it is (and isn't) called and drive both success/failure paths.
-const { sendForm } = vi.hoisted(() => ({ sendForm: vi.fn() }));
-vi.mock("@emailjs/browser", () => ({ default: { sendForm } }));
+const { sendForm } = vi.hoisted(() => ({
+  sendForm: vi.fn(),
+}));
+vi.mock("@emailjs/browser", () => ({
+  default: { sendForm },
+}));
 
 const validInput = {
   name: "John",
