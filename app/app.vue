@@ -5,7 +5,9 @@ const transition = ref<TransitionProps | false>({ name: "slide-left" });
 
 useHead({
   titleTemplate: (titleChunk) => {
-    return titleChunk ? `${titleChunk} - Ben M` : "Ben - M";
+    return titleChunk
+      ? `${titleChunk} - Ben M`
+      : "Ben - M";
   },
 });
 
@@ -25,7 +27,11 @@ if (import.meta.client) {
     const fromIdx = pages.findIndex(page => page.name === fromName);
     if (toIdx === -1 || fromIdx === -1)
       return;
-    transition.value = { name: toIdx < fromIdx ? "slide-right" : "slide-left" };
+    transition.value = {
+      name: toIdx < fromIdx
+        ? "slide-right"
+        : "slide-left",
+    };
   });
 }
 </script>

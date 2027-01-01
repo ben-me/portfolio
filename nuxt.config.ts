@@ -40,7 +40,12 @@ export default defineNuxtConfig({
       },
     },
   },
-  modules: ["@nuxt/image", "@nuxtjs/i18n", "@pinia/nuxt", "@nuxt/test-utils/module"],
+  modules: [
+    "@nuxt/image",
+    "@nuxtjs/i18n",
+    "@pinia/nuxt",
+    "@nuxt/test-utils/module",
+  ],
   i18n: {
     customRoutes: "config",
     pages: {
@@ -60,8 +65,18 @@ export default defineNuxtConfig({
     defaultLocale: "de",
     baseUrl: "https://mehler.dev",
     locales: [
-      { code: "de", name: "Deutsch", file: "de.json", language: "de-DE" },
-      { code: "en", name: "English", file: "en.json", language: "en-US" },
+      {
+        code: "de",
+        name: "Deutsch",
+        file: "de.json",
+        language: "de-DE",
+      },
+      {
+        code: "en",
+        name: "English",
+        file: "en.json",
+        language: "en-US",
+      },
     ],
   },
   vite: {

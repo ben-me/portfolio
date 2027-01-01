@@ -8,7 +8,11 @@ const skills = computed(() => [
   { label: "HTML", value: 95 },
   { label: "CSS", value: 90 },
   { label: "TypeScript", value: 75 },
-  { label: t("about_skill_accessibility"), value: 80, dataKey: "accessibility" },
+  {
+    label: t("about_skill_accessibility"),
+    value: 80,
+    dataKey: "accessibility",
+  },
 ]);
 
 const experiences = computed(() => [

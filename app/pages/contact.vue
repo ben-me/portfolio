@@ -67,7 +67,13 @@ async function handleSubmit() {
       formRef.value ?? "",
       { publicKey: config.public.emailjsPublicKey },
     );
-    form.value = { name: "", email: "", phone: "", subject: "", description: "" };
+    form.value = {
+      name: "",
+      email: "",
+      phone: "",
+      subject: "",
+      description: "",
+    };
     notifications.create({
       status: "success",
       message: t("contact_success_message"),
